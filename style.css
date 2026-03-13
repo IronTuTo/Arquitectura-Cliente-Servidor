@@ -1,0 +1,86 @@
+/* --- ARCHIVO DE ESTILOS CSS --- */
+
+:root {
+    /* Variables de colores para un diseño*/
+    --primary: #2c3e50;
+    --secondary: #3498db;
+    --accent: #e67e22;
+    --bg: #f4f7f6;
+    --text: #333;
+}
+
+body {
+    /* Estilos generales y tipografía */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--bg);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    /* Encabezado principal */
+    background: var(--primary);
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    border-bottom: 5px solid var(--secondary);
+}
+
+.container {
+    /* Contenedor para centrar el contenido */
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+section {
+    /* Bloques blancos de contenido */
+    background: white;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    /* Títulos de sección con detalle naranja */
+    color: var(--secondary);
+    border-left: 5px solid var(--accent);
+    padding-left: 15px;
+}
+
+.concept-grid {
+    /* Rejilla de dos columnas */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.highlight {
+    /* Resaltado de texto */
+    font-weight: bold;
+    color: var(--primary);
+}
+
+footer {
+    /* Pie de página */
+    background: #ddd;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+.references {
+    /* Formato para bibliografía */
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 600px) {
+    /* En pantallas pequeñas, las columnas se apilan */
+    .concept-grid {
+        grid-template-columns: 1fr;
+    }
+}
